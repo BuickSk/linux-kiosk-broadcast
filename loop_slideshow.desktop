@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Slideshow TV
+Exec=/bin/bash /home/kiosk/loop_slideshow.sh
+X-GNOME-Autostart-enabled=true
+Terminal=false
